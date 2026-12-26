@@ -1,0 +1,9 @@
+Sample 1  2026-12-17 22:14:44  CPU 12.2%  Memory 50.8%  Disk 71.1%
+Network TX/RX (bytes): 110431529 / 1432897373
+Top 5 RAM: msedge.exe, bambu-studio.exe, MemCompression, msedge.exe, explorer.exe
+Sample 2  2026-12-17 22:14:57  CPU 10.6%  Memory 51.2%  Disk 71.1%
+Network TX/RX (bytes): 110599625 / 1434185814
+Top 5 RAM: msedge.exe, bambu-studio.exe, MemCompression, msedge.exe, explorer.exe
+Sample 3  2026-12-17 22:15:12  CPU 14.9%  Memory 50.9%  Disk 71.1%
+Network TX/RX (bytes): 110942157 / 1437236972
+Top 5 RAM: msedge.exe, bambu-studio.exe, MemCompression, msedge.exe, explorer.exe
